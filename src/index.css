@@ -1,4 +1,5 @@
 body {
+  background: #F6B0BB;
   margin: 0;
   font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
@@ -7,7 +8,110 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+
+
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
+}
+
+/*Header Component*/
+.header {
+  background-color: #7e8c69;
+  position: sticky;
+  top: 0;
+  padding: 40px;
+  color: white;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.header ul {
+  list-style: none;
+  padding: 0;
+}
+
+.header li {
+  display: inline;
+  margin-right: 40px;
+}
+
+.header a {
+  color: white;
+  text-decoration: none;
+}
+
+.header a:hover {
+  text-decoration: underline;
+}
+
+ /*Main Component*/
+.main{
+  text-align: center;
+  padding: 200px;
+}
+
+.contact-button {
+  background: linear-gradient(135deg, #ff6ec4, #7873f5);
+  color: white;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.contact-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+.view-project {
+  background: linear-gradient(135deg, #ff6ec4, #7873f5);
+  color: white;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.view-project:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+
+/*Projects Component*/
+.my-projects {
+  background-color: white;           /* hvit bakgrunn */
+    border-radius: 12px;               /* rundede hjørner */
+    padding: 20px;                     /* innvendig margin */
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1); /* myk skygge */
+    transition: transform 0.3s, box-shadow 0.3s; /* animasjon */
+    max-width: 300px;                  /* maks bredde */
+    margin: 15px;                      /* litt avstand mellom boksene */
+    display: inline-block;
+}
+
+
+.my-projects:hover {
+    transform: translateY(-5px);       /* “løfter” boksen litt */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15); /* mer fremtredende skygge */
+}
+
+.my-projects h3 {
+    margin-top: 0;
+    font-size: 1.2rem;
+}
+
+.my-projects p {
+    font-size: 0.95rem;
+    color: #555;
 }
