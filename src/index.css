@@ -8,6 +8,36 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+.fancy-bg {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background: linear-gradient(45deg, #ffb6e6, #b39ddb, #a0c4ff, #b9fbc0);
+  background-size: 400% 400%;
+  animation: gradientShift 20s ease infinite, hueShift 12s linear infinite alternate;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes hueShift {
+  0% { filter: hue-rotate(0deg); }
+  50% { filter: hue-rotate(180deg); }
+  100% { filter: hue-rotate(360deg); }
+}
+
+body, html {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+}
+
 
 
 code {
@@ -50,6 +80,7 @@ code {
   text-align: center;
   padding: 200px;
 }
+
 
 .contact-button {
   background: linear-gradient(135deg, #ff6ec4, #7873f5);
@@ -96,7 +127,7 @@ code {
     box-shadow: 0 4px 20px rgba(0,0,0,0.1); /* myk skygge */
     transition: transform 0.3s, box-shadow 0.3s; /* animasjon */
     max-width: 300px;                  /* maks bredde */
-    margin: 15px;                      /* litt avstand mellom boksene */
+    margin: 40px 15px 15px 60px;                      /* litt avstand mellom boksene */
     display: inline-block;
 }
 
@@ -114,4 +145,50 @@ code {
 .my-projects p {
     font-size: 0.95rem;
     color: #555;
+}
+
+/*About me component*/
+.info-box {
+  /* størrelse og plassering */
+  width: 400px;            /* smalere og mer rektangel nedover */
+  min-height: 500px;       /* høyde så den strekker seg nedover */
+  margin: 2rem 0 5rem 2rem;/* plasserer den litt ut fra venstrekanten */
+  float: left;             /* holder den til venstresiden */
+
+  /* utseende */
+  background: #ffffff;
+  color: #111827;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 10px 25px rgba(0,0,0,.08);
+
+  /* scroll om det blir mye tekst */
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.info-box {
+  font-size: 1.25rem;
+  line-height: 1.7;
+  color: #333;
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.my-projects {
+  /* ...eksisterende kode... */
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+
+/*Projects Section*/
+#projectsh2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  text-align:center;
 }
